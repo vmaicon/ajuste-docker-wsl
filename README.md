@@ -6,7 +6,7 @@ Desktop com WSL 2, aponta riscos e compacta os discos virtuais, que crescem com 
 > **English:** Claude Code plugin, also usable as a standalone Windows package, that checks disk, memory, swap, logs, build
 > cache and volumes of Docker Desktop with WSL 2, explains the findings and helps fix them. It can also compact the WSL
 > virtual disks (`.vhdx`), which grow with use and never shrink on their own. Messages and docs are in Brazilian Portuguese.
-> Nothing is deleted without your confirmation, except items you run directly in the advanced tools menu.
+> Nothing is deleted without your confirmation.
 
 Requisitos: Windows 10 ou 11 e Docker Desktop com WSL 2. O plugin roda no Claude Code instalado dentro do WSL.
 
@@ -53,7 +53,7 @@ ela é diferente, e o Claude oferece a reinstalação.
 | Limpar só o cache de build (opção `3`) | Só você, pelo atalho | `SIM` |
 | Manutenção completa (opção `2`): limpar o cache, desligar o WSL e compactar os discos | Só você, pelo atalho | Administrador do Windows, resumo do que será feito e `SIM` |
 | Apagar imagens sem container ou versões antigas do VS Code Server | Só você, pelo atalho | Uma pergunta para cada uma; sem resposta clara, vale não |
-| Ferramentas avançadas do menu | Só você | Variam. A limpeza de cache e o `fstrim` rodam direto; as demais ações que alteram algo pedem confirmação |
+| Ferramentas avançadas do menu | Só você, pelo atalho | Administrador do Windows e `SIM` em toda opção que altera algo |
 
 - **Administrador:** só para a compactação, feita com o `diskpart` do Windows, e para as ferramentas avançadas.
 - **Container privilegiado:** a compactação usa um, temporário, para rodar o `fstrim` no disco do Docker.
@@ -76,8 +76,8 @@ Baixe o zip da versão, extraia tudo e dê dois cliques em `Instalar.cmd`. O uso
 4. Crie a tag e o zip para quem não usa o Claude, trocando o número da versão:
 
    ```bash
-   git tag v1.0.1
-   git archive --format=zip --prefix=ajuste-docker-wsl/ -o ajuste-docker-wsl_1.0.1.zip v1.0.1:skills/ajuste-docker-wsl
+   git tag v1.0.2
+   git archive --format=zip --prefix=ajuste-docker-wsl/ -o ajuste-docker-wsl_1.0.2.zip v1.0.2:skills/ajuste-docker-wsl
    ```
 
 5. Envie o commit e a tag, e anexe o zip à versão publicada.

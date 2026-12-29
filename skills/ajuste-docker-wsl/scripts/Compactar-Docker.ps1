@@ -778,10 +778,10 @@ function Show-MenuAvancado {
 
         switch ($option) {
             "1" { Show-CurrentStatus }
-            "2" { Invoke-BuildCachePrune | Out-Null }
+            "2" { if (Confirm-Sim "Apaga o cache de build sem uso. O proximo build sera mais lento.") { Invoke-BuildCachePrune | Out-Null } }
             "3" { if (Confirm-Sim "Apaga containers parados e imagens sem uso.") { Invoke-SystemPrune } }
             "4" { Invoke-SystemPrune -IncludeVolumes }
-            "5" { Invoke-DockerFstrim | Out-Null }
+            "5" { if (Confirm-Sim "Usa um container privilegiado temporario. Nenhum dado e apagado.") { Invoke-DockerFstrim | Out-Null } }
             "6" {
                 Stop-DockerAndWsl
                 Invoke-DiskPartCompact | Out-Null

@@ -151,6 +151,11 @@ por você, porque desligar o WSL encerra a sessão do Claude.
 
 ## Mudanças
 
+**1.0.2**
+
+- Nas ferramentas avançadas, limpar o cache de build e executar o `fstrim` também pedem `SIM`. Reinstale o atalho para
+  receber a mudança.
+
 **1.0.1**
 
 - Ícone, exemplos de uso, seção de segurança e resumo em inglês na página do projeto. Os scripts não mudaram.
