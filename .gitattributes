@@ -1,3 +1,4 @@
 # O .cmd precisa do fim de linha do Windows: fica guardado como esta, para o zip do git archive sair certo.
 * text=auto eol=lf
 *.cmd -text
+*.png binary

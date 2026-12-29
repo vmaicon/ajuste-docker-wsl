@@ -151,6 +151,10 @@ por você, porque desligar o WSL encerra a sessão do Claude.
 
 ## Mudanças
 
+**1.0.1**
+
+- Ícone, exemplos de uso, seção de segurança e resumo em inglês na página do projeto. Os scripts não mudaram.
+
 **29/12/2026**
 
 - Distribuição também como plugin do Claude Code.

@@ -1,6 +1,6 @@
 {
   "name": "ajuste-docker-wsl",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Diagnostica e ajusta o Docker Desktop com WSL 2 no Windows: disco, memória, cache de build e compactação dos discos virtuais.",
   "author": {
     "name": "vmaicon"
