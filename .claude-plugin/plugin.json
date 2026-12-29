@@ -1,0 +1,17 @@
+{
+  "name": "ajuste-docker-wsl",
+  "version": "1.0.0",
+  "description": "Diagnostica e ajusta o Docker Desktop com WSL 2 no Windows: disco, memória, cache de build e compactação dos discos virtuais.",
+  "author": {
+    "name": "vmaicon"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/vmaicon/ajuste-docker-wsl",
+  "repository": "https://github.com/vmaicon/ajuste-docker-wsl",
+  "keywords": [
+    "docker",
+    "wsl",
+    "windows",
+    "vhdx"
+  ]
+}

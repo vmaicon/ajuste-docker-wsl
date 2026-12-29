@@ -1,0 +1,12 @@
+{
+  "name": "docker-wsl",
+  "description": "Manutenção do Docker Desktop com WSL 2 em máquinas Windows.",
+  "owner": { "name": "vmaicon" },
+  "plugins": [
+    {
+      "name": "ajuste-docker-wsl",
+      "source": "./",
+      "description": "Diagnostica, ajusta e compacta o Docker Desktop com WSL 2."
+    }
+  ]
+}
